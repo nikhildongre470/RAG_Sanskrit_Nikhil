@@ -237,6 +237,6 @@ This project is for educational purposes as part of an internship assignment.
 
 ---
 
-**Author**: <Your Name>  
+**Author**: Nikhil Dongre
 **Date**: January 2026  
-**Contact**: <your.email@example.com>
+**Contact**: nikhildongre470@gmail.com
