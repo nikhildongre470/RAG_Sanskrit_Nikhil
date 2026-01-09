@@ -1,0 +1,35 @@
+# Configuration for Sanskrit RAG System
+
+# Data paths
+data:
+  documents_dir: "./data/sanskrit_docs"
+  index_path: "./code/index.faiss"
+  chunks_path: "./code/chunks.pkl"
+
+# Preprocessing settings
+preprocessing:
+  chunk_size: 500  # Characters per chunk
+  chunk_overlap: 50  # Overlap between chunks
+
+# Embedding model
+embedding:
+  model_name: "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
+  batch_size: 32
+
+# Retrieval settings
+retrieval:
+  top_k: 3  # Number of chunks to retrieve
+  similarity_metric: "L2"  # L2 or cosine
+
+# Generation settings
+generation:
+  model_path: null  # Path to GGUF model file (set to actual path)
+  max_tokens: 256
+  temperature: 0.7
+  n_ctx: 2048  # Context window
+  n_threads: 4  # CPU threads
+
+# Performance
+performance:
+  verbose_logging: true
+  track_metrics: true

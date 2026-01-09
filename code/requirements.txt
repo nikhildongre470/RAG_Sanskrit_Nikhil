@@ -1,0 +1,24 @@
+# Core dependencies for Sanskrit RAG System
+
+# Document processing
+PyPDF2==3.0.1
+python-docx==1.1.0
+
+# Embeddings and retrieval
+sentence-transformers==3.0.1
+faiss-cpu==1.8.0
+numpy==1.26.4
+
+# LLM inference (CPU-based)
+llama-cpp-python==0.3.2
+
+# Utilities
+pyyaml==6.0.1
+tqdm==4.66.4
+
+# Optional: for better Sanskrit text processing
+indic-transliteration==2.3.39
+
+# Development
+pytest==8.3.4
+black==24.8.0
